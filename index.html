@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WDD 130 - Portal Page</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <style>
+        .portal-content {
+            padding: 40px;
+            color: #E8DFC9;
+        }
+        .portal-content h2 {
+            color: #E8DFC9;
+            font-size: 2em;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .project-card {
+            background: #264326;
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px solid #153026;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        .project-card h3 {
+            color: #E8DFC9;
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        .project-card a {
+            color: #EBDDBB;
+            text-decoration: none;
+            font-size: 1.1em;
+            display: block;
+            padding: 10px;
+            background: #A5412E;
+            border-radius: 5px;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .project-card a:hover {
+            background: #153026;
+        }
+        .section-title {
+            color: #E8DFC9;
+            font-size: 1.5em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #153026;
+            padding-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <img src="images/logo.png" alt="Logo">
+            <h1>WDD 130 Portal</h1>
+        </header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="wwr/index.html">White Water Rafting</a>
+        </nav>
+        <main>
+            <div class="portal-content">
+                <h2>Welcome to WDD 130 Projects</h2>
+                <p style="text-align: center; font-size: 1.2em; margin-bottom: 30px;">
+                    Explore the collection of web development projects below.
+                </p>
+                
+                <div class="section-title">ICE Projects</div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Apostle Spotlight</h3>
+                        <p>View profiles of LDS apostles</p>
+                        <a href="ice/apostle_spotlight/apostles.html">View Project</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Favorite Devotional</h3>
+                        <p>Favorite devotional page</p>
+                        <a href="ice/favorite_devo/favdevo.html">View Project</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Gallery</h3>
+                        <p>Image gallery showcase</p>
+                        <a href="ice/gallery/gallery.html">View Project</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Grid Flags</h3>
+                        <p>CSS Grid flag examples</p>
+                        <a href="ice/grid_flags/flags.html">View Project</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Halloween</h3>
+                        <p>Halloween themed page</p>
+                        <a href="ice/halloween/index.html">View Project</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Positioning</h3>
+                        <p>CSS positioning examples</p>
+                        <a href="ice/positioning/positioning.html">View Project</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Prophet Cards</h3>
+                        <p>Prophet card design</p>
+                        <a href="ice/prophet_cards/nelson.html">View Project</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Signup Form</h3>
+                        <p>Registration form page</p>
+                        <a href="ice/signup/signup.html">View Project</a>
+                    </div>
+                </div>
+
+                <div class="section-title">Main Projects</div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>White Water Rafting</h3>
+                        <p>Complete website for a rafting company</p>
+                        <a href="wwr/index.html">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <p>&copy; 2024 WDD 130 - Portal Page | All rights reserved</p>
+        </footer>
+    </div>
+</body>
+</html>
+
